@@ -16,9 +16,7 @@ Then hit "Connect."
 
 
 ## Using the Controller
-Before you can begin recording data, you first need to calibrate the system. To create a calibration, click the "New Session" button:
-
-Then click "Add Calibration":
+Before you can begin recording data, you first need to calibrate the system. To create a calibration, click the "New Session" button. Then click "Add Calibration":
 ![add calibration](usagescreenshots/add_calibration.png)
 
 Enter a name for the calibration and click "Create":
@@ -26,21 +24,20 @@ Enter a name for the calibration and click "Create":
 
 The controller needs data to calculate the calibration. To record data, click the "New Recording" button.
 > NOTE: For calibration to work properly, only 1 person can be in view of the cameras at once
+
 ![calibration record data](usagescreenshots/calibration_new_recording.png)
 
 Once you start recording, make sure you are in view of both cameras. When you're finished, click "Stop Recording":
 ![calibration record stop](usagescreenshots/calibration_stop_recording.png)
 
-Wait for the data to be processed. When processing is complete, an error graph should appear:
+Wait for the data to be processed. When processing is complete, an error graph should appear. To finish creating the calibration, click "Finish":
 ![calibration error](usagescreenshots/calibration_error.png)
 
-To finish creating the calibration, click "Finish":
+Now to finish creating your session, input a name and select the correct calibration from the list. Multiple sessions can share the same calibration:
 ![create session](usagescreenshots/create_session.png)
 
-Now to finish creating your session, input a name and select the correct calibration from the list. Multiple sessions can share the same calibration:
-![select session](usagescreenshots/select_session.png)
-
 The new session should appear in the table. Select it:
+![select session](usagescreenshots/select_session.png)
 
 You should now see a view of what the cameras are detecting. To start recording data, click "New Recording":
 ![session home](usagescreenshots/session_home.png)
