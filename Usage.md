@@ -10,7 +10,9 @@ You can also access the web console from other machines if you are on the same n
 proper firewall rules, etc. configured.
 
 ## Connecting the Cameras
-Once you've started the Camera program. Enter the IP of the controller.
+Once you've started the Camera program. Enter the IP of the controller and configure the camera id.
+
+> NOTE: Due to issue [#4](../issues/4), you must have a camera with id "camera1". The system is known to work with ids "camera1" and "camera2".
 
 Then hit "Connect."
 
